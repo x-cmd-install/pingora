@@ -14,13 +14,13 @@ x install pingora
 
 ## Code insight
 
-Total: **119,913** lines of code across **331** files in the top 5 languages.
+Total: **125,683** lines of code across **332** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 118,285 | 11,123 | 15,609 | 296 |
-| Toml | 1,083 | 94 | 147 | 27 |
-| Bitbake | 505 | 68 | 106 | 4 |
+| Rust | 124,043 | 11,432 | 16,113 | 297 |
+| Toml | 1,089 | 105 | 148 | 27 |
+| Bitbake | 511 | 68 | 106 | 4 |
 | Dockerfile | 17 | 0 | 3 | 1 |
 | Yaml | 17 | 0 | 0 | 3 |
 
@@ -32,26 +32,26 @@ Total: **119,913** lines of code across **331** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.9.1` (2026-11-03)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 28,335 · **Forks**: 1,864 · **Open issues**: 512 · **Contributors**: 226
+- **Stars**: 28,395 · **Forks**: 1,872 · **Open issues**: 515 · **Contributors**: 232
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 124 · **Open PRs**: 141 · **Closed issues**: 303 · **Open issues**: 209 · **Commits**: 839
+- **Releases**: 11 · **Merged PRs**: 125 · **Open PRs**: 141 · **Closed issues**: 305 · **Open issues**: 210 · **Commits**: 864
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 30 | 2 | 19 | 4 |
-| last60d | 2026-10-07 | 1 | 6 | 48 | 20 | 32 | 40 |
-| 90d | 2026-09-07 | 2 | 8 | 62 | 27 | 49 | 60 |
-| last180d | 2026-06-09 | 2 | 13 | 82 | 45 | 68 | 163 |
-| 360d | 2025-12-11 | 5 | 29 | 98 | 68 | 84 | 336 |
-| last720d | 2024-12-16 | 7 | 62 | 128 | 134 | 124 | 560 |
+| 30d | 2026-11-08 | 0 | 2 | 29 | 2 | 20 | 9 |
+| last60d | 2026-10-09 | 1 | 7 | 48 | 21 | 34 | 62 |
+| 90d | 2026-09-09 | 2 | 8 | 62 | 28 | 49 | 82 |
+| last180d | 2026-06-11 | 2 | 14 | 82 | 47 | 69 | 182 |
+| 360d | 2025-12-13 | 5 | 30 | 98 | 70 | 85 | 360 |
+| last720d | 2024-12-18 | 7 | 63 | 128 | 136 | 125 | 585 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for pingora lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:29:41Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:19:06Z._
