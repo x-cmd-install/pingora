@@ -36,7 +36,7 @@ Total: **125,683** lines of code across **332** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,463 · **Forks**: 1,901 · **Open issues**: 532 · **Contributors**: 231
+- **Stars**: 28,486 · **Forks**: 1,901 · **Open issues**: 532 · **Contributors**: 231
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **125,683** lines of code across **332** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 60 | 1 | 30 | 3 |
-| last60d | 2026-10-22 | 1 | 6 | 88 | 18 | 42 | 35 |
-| 90d | 2026-09-22 | 1 | 7 | 95 | 26 | 62 | 72 |
-| last180d | 2026-06-24 | 2 | 13 | 122 | 42 | 84 | 163 |
-| 360d | 2025-12-26 | 5 | 29 | 140 | 68 | 101 | 354 |
-| last720d | 2024-12-31 | 7 | 61 | 170 | 134 | 140 | 580 |
+| 30d | 2026-11-22 | 0 | 1 | 60 | 0 | 25 | 3 |
+| last60d | 2026-10-23 | 1 | 5 | 88 | 18 | 42 | 35 |
+| 90d | 2026-09-23 | 1 | 7 | 95 | 26 | 62 | 72 |
+| last180d | 2026-06-25 | 2 | 13 | 120 | 42 | 82 | 163 |
+| 360d | 2025-12-27 | 5 | 29 | 140 | 68 | 101 | 354 |
+| last720d | 2025-01-01 | 7 | 61 | 170 | 134 | 140 | 580 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for pingora lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:29:58Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:02Z._
