@@ -36,22 +36,22 @@ Total: **127,285** lines of code across **332** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,510 · **Forks**: 1,903 · **Open issues**: 537 · **Contributors**: 237
+- **Stars**: 28,522 · **Forks**: 1,907 · **Open issues**: 537 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 126 · **Open PRs**: 186 · **Closed issues**: 306 · **Open issues**: 231 · **Commits**: 874
+- **Releases**: 11 · **Merged PRs**: 126 · **Open PRs**: 193 · **Closed issues**: 306 · **Open issues**: 231 · **Commits**: 874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 58 | 0 | 28 | 5 |
-| last60d | 2026-10-27 | 1 | 6 | 89 | 3 | 47 | 45 |
-| 90d | 2026-09-27 | 1 | 8 | 98 | 25 | 66 | 82 |
-| last180d | 2026-06-29 | 2 | 14 | 123 | 43 | 86 | 173 |
-| 360d | 2025-12-31 | 5 | 30 | 143 | 69 | 105 | 364 |
-| last720d | 2025-01-05 | 7 | 62 | 173 | 133 | 144 | 590 |
+| 30d | 2026-11-27 | 0 | 2 | 65 | 0 | 28 | 5 |
+| last60d | 2026-10-28 | 1 | 6 | 96 | 3 | 46 | 45 |
+| 90d | 2026-09-28 | 1 | 8 | 105 | 25 | 66 | 82 |
+| last180d | 2026-06-30 | 2 | 14 | 129 | 43 | 86 | 173 |
+| 360d | 2026-01-01 | 5 | 30 | 150 | 69 | 105 | 364 |
+| last720d | 2025-01-06 | 7 | 62 | 180 | 133 | 144 | 590 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for pingora lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:55Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:38:26Z._
