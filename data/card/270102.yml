@@ -1,0 +1,138 @@
+about:
+  description: "A library for building fast, reliable and evolvable network services."
+  license: Apache-2.0
+  homepage: 
+  head: cdf55a0
+  archived: false
+  latestVersion: "0.9.1"
+  latestRelease: "0.9.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:08:29Z
+timeline:
+  created: 2023-05-05
+  lastCommit: 2026-12-22
+  lastVersion: 2026-11-03
+  lastRelease: 2026-11-03
+  lastPrerelease: 
+popularity:
+  star: 28655
+  watcher: 183
+  fork: 1917
+  release: 11
+  contributor: 238
+  pullRequest: 653
+  issue: 540
+language:
+  Rust: 6212214
+  Dockerfile: 941
+  Shell: 137
+  HTML: 13
+totalBytes: 6213305
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 2
+    openPR: 75
+    closedIssue: 0
+    openIssue: 28
+    commit: 2
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 4
+    openPR: 89
+    closedIssue: 3
+    openIssue: 47
+    commit: 35
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 8
+    openPR: 101
+    closedIssue: 22
+    openIssue: 61
+    commit: 74
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 14
+    openPR: 127
+    closedIssue: 43
+    openIssue: 88
+    commit: 167
+  last360d:
+    since: 2026-01-07
+    release: 5
+    mergedPR: 29
+    openPR: 147
+    closedIssue: 66
+    openIssue: 107
+    commit: 356
+  last720d:
+    since: 2025-01-12
+    release: 7
+    mergedPR: 62
+    openPR: 175
+    closedIssue: 131
+    openIssue: 145
+    commit: 590
+total:
+  release: 11
+  mergedPR: 126
+  openPR: 187
+  closedIssue: 306
+  openIssue: 234
+  commit: 874
+---
+path: /home/runner/.x-repo/github.com/cloudflare/pingora
+collectedAt: 2027-01-02T06:08:31Z
+loc:
+  Rust:
+    code: 125644
+    comments: 11516
+    blanks: 16273
+    files: 297
+  Toml:
+    code: 1090
+    comments: 105
+    blanks: 148
+    files: 27
+  Bitbake:
+    code: 511
+    comments: 68
+    blanks: 106
+    files: 4
+  Dockerfile:
+    code: 17
+    comments: 0
+    blanks: 3
+    files: 1
+  Yaml:
+    code: 17
+    comments: 0
+    blanks: 0
+    files: 3
+  Sh:
+    code: 5
+    comments: 1
+    blanks: 0
+    files: 1
+  Html:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1502
+    blanks: 499
+    files: 27
+total:
+  code: 127899
+  comments: 24129
+  blanks: 18818
+  files: 361
+---
+
+---
